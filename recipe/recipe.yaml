@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tsfresh
-  version: "0.21.2"
+  version: "0.22.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: a960f474498da07f5ed9992f2054db1d7483e224fdf91d89c28535c3af5cb17d
+  sha256: 1fa98d06ea91e2fdf0004f81564b65b887bcbf1259bac0f59775dc86f85055bc
 
 build:
   number: 0
@@ -27,20 +27,17 @@ requirements:
   run:
     - pywavelets
     - python >=${{ python_min }}
-    - setuptools
     - requests >=2.9.1
     - numpy >=1.15.1
     - pandas >=0.25.0
-    - scipy >=1.2.0
+    - scipy >=1.14.0
     - statsmodels >=0.13
     - patsy >=0.4.1
     - scikit-learn >=0.22.0
     - tqdm >=4.10.0
     - dask >=2.9.0
-    - distributed >=2.11.0
     - stumpy >=1.11.1
     - cloudpickle
-
 tests:
   - python:
       imports:
